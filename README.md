@@ -53,12 +53,12 @@ Currently building <a href="https://github.com/JeanphiloGong/daokin"><strong>Dao
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/JeanphiloGong/ai-translator"><img src="assets/icon-translator.svg" width="72" alt="AI Translator icon"></a>
+      <a href="https://github.com/JeanphiloGong/feedback-is-all-you-need"><img src="assets/icon-feedback.svg" width="72" alt="Feedback Is All You Need icon"></a>
     </td>
     <td>
-      <a href="https://github.com/JeanphiloGong/ai-translator"><strong>AI Translator</strong></a><br>
-      English and Japanese translation, grammar notes, and a local history for everyday learning.<br>
-      <code>CLI + API</code> · Python / FastAPI / SQLite
+      <a href="https://github.com/JeanphiloGong/feedback-is-all-you-need"><strong>Feedback Is All You Need</strong></a><br>
+      Researching whether continual feedback, memory, and correction matter more than parameter scale for adaptive intelligence.<br>
+      <code>Research project</code> · Agents / Continual learning
     </td>
   </tr>
 </table>
