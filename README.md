@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Jeanphilo Gong. Builder. Explorer of AI and Web3.">
+  <img src="assets/banner.png" width="100%" alt="Jeanphilo Gong. Builder of AI agent systems, research tools, and Web3 products.">
 </p>
 
-Building AI + Web3 products. Exploring research tools and developer workflows.
+Building AI agent systems, research tools, and Web3 products.
 
-Currently building <a href="https://github.com/JeanphiloGong/daokin"><strong>DaoKin</strong></a> — experiments in user-owned creations and communities.
+Current work connects agent coordination, evidence-driven research, user-owned creations, and agent-assisted trading.
 
 <p>
   <a href="https://jeanphilogong.github.io/jeanblog/"><img src="assets/icon-web.svg" width="18" height="18" alt=""> Blog</a>
@@ -18,53 +18,19 @@ Currently building <a href="https://github.com/JeanphiloGong/daokin"><strong>Dao
   <a href="https://t.me/Jeanphilo"><img src="assets/icon-chat.svg" width="18" height="18" alt=""> Telegram · @Jeanphilo</a>
 </p>
 
-## Selected work
+## Current work
 
-<table width="100%">
-  <tr>
-    <td width="88">
-      <a href="https://github.com/JeanphiloGong/daokin"><img src="assets/icon-daokin.svg" width="72" alt="DaoKin icon"></a>
-    </td>
-    <td>
-      <a href="https://github.com/JeanphiloGong/daokin"><strong>DaoKin</strong></a><br>
-      AI + Web3 for user-owned creations and communities. Where kin become Daos.<br>
-      <code>Early prototype</code> · SvelteKit / Go / Solidity
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/JeanphiloGong/tsingai-lens"><img src="assets/icon-lens.svg" width="72" alt="Lens icon"></a>
-    </td>
-    <td>
-      <a href="https://github.com/JeanphiloGong/tsingai-lens"><strong>Lens</strong></a><br>
-      Compare results across papers and trace research findings back to their sources.<br>
-      <code>In development</code> · Materials science first
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/JeanphiloGong/Agents-spec"><img src="assets/icon-agents.svg" width="72" alt="Agents-spec icon"></a>
-    </td>
-    <td>
-      <a href="https://github.com/JeanphiloGong/Agents-spec"><strong>Agents-spec</strong></a><br>
-      Role-based AGENTS.md specs, Codex Skills, and reusable workflows for coding agents.<br>
-      <code>Specs &amp; skills</code> · Developer workflows
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/JeanphiloGong/feedback-is-all-you-need"><img src="assets/icon-feedback.svg" width="72" alt="Feedback Is All You Need icon"></a>
-    </td>
-    <td>
-      <a href="https://github.com/JeanphiloGong/feedback-is-all-you-need"><strong>Feedback Is All You Need</strong></a><br>
-      Researching whether continual feedback, memory, and correction matter more than parameter scale for adaptive intelligence.<br>
-      <code>Research project</code> · Agents / Continual learning
-    </td>
-  </tr>
-</table>
+| Project | What it is | Stage |
+| --- | --- | --- |
+| [Workfolk](https://github.com/JeanphiloGong/workfolk) | A small playable world where autonomous agents share goals, resources, tools, and work products. | Runnable reference |
+| [TsingAI-Lens](https://github.com/JeanphiloGong/tsingai-lens) | A research workspace for comparing papers and tracing findings back to their sources. | In development |
+| [DaoKin](https://github.com/JeanphiloGong/daokin) | AI + Web3 experiments for user-owned creations and communities. | Early prototype |
+| [ContribFund](https://github.com/JeanphiloGong/contribfund) | A design for Git collaboration where merged contributions can receive project-defined shares and testnet settlement. | Design / testnet plan |
+| [SignalPilot](https://github.com/JeanphiloGong/signalpilot) | Agent-assisted trading plans with deterministic Freqtrade execution. | Early planning |
+| [Feedback Is All You Need](https://github.com/JeanphiloGong/feedback-is-all-you-need) | Research on whether continual feedback, memory, and correction matter more than parameter scale for adaptive intelligence. | Research project |
 
-<p>
-  <a href="https://github.com/JeanphiloGong/daokin">
-    <img src="assets/daokin.png" width="100%" alt="DaoKin project introduction. AI + Web3. Where kin become Daos. Work in progress.">
-  </a>
-</p>
+## Tutorials and implementation handbooks
+
+- [Workfolk Tutorial](https://github.com/JeanphiloGong/workfolk-tutorial) · Design and implementation chapters for the Workfolk Agent Kernel.
+- [SignalPilot Tutorial](https://github.com/JeanphiloGong/signalpilot-tutorial) · Verified steps from closed-candle trade plans to agent-assisted Freqtrade execution.
+- [ContribFund Tutorial](https://github.com/JeanphiloGong/contribfund-tutorial) · A versioned path from contribution-share contracts to the testnet settlement flow.
