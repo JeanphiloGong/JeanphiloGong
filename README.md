@@ -28,9 +28,3 @@ Current work connects agent coordination, evidence-driven research, user-owned c
 | [ContribFund](https://github.com/JeanphiloGong/contribfund) | A design for Git collaboration where merged contributions can receive project-defined shares and testnet settlement. | Design / testnet plan |
 | [SignalPilot](https://github.com/JeanphiloGong/signalpilot) | Agent-assisted trading plans with deterministic Freqtrade execution. | Early planning |
 | [Feedback Is All You Need](https://github.com/JeanphiloGong/feedback-is-all-you-need) | Research on whether continual feedback, memory, and correction matter more than parameter scale for adaptive intelligence. | Research project |
-
-## Tutorials and implementation handbooks
-
-- [Workfolk Tutorial](https://github.com/JeanphiloGong/workfolk-tutorial) · Design and implementation chapters for the Workfolk Agent Kernel.
-- [SignalPilot Tutorial](https://github.com/JeanphiloGong/signalpilot-tutorial) · Verified steps from closed-candle trade plans to agent-assisted Freqtrade execution.
-- [ContribFund Tutorial](https://github.com/JeanphiloGong/contribfund-tutorial) · A versioned path from contribution-share contracts to the testnet settlement flow.
